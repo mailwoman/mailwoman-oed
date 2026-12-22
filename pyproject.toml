@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mailwoman-oed"
+version = "0.1.0"
+description = "Offline Open Exposure Data (OED) batch geocoder CLI for Oasis LMF powered by Mailwoman"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Teffen Ellis" },
+]
+keywords = [
+    "oed",
+    "oasis-lmf",
+    "catastrophe-modeling",
+    "insurance",
+    "geocoding",
+    "mailwoman",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.8",
+]
+
+[project.scripts]
+mailwoman-oed = "mailwoman_oed.cli:main"
+
+[project.urls]
+Homepage = "https://mailwoman.dev"
+Repository = "https://github.com/mailwoman/mailwoman-oed"
+Issues = "https://github.com/mailwoman/mailwoman-oed/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

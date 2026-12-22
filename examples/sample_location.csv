@@ -1,0 +1,7 @@
+PortNumber,AccNumber,LocNumber,CountryCode,Latitude,Longitude,StreetAddress,PostalCode,City,AreaCode,AreaName,AddressMatch,GeocodeQuality,Geocoder,OccupancyCode,ConstructionCode,YearBuilt,LocPerilsCovered,BuildingTIV,ContentsTIV,LocCurrency,OEDVersion
+PORT-001,ACC-1001,LOC-0001,US,,,1600 Pennsylvania Ave NW,20500,Washington,DC,District of Columbia,,,,1050,5100,1998,WW1;QEQ,2500000,500000,USD,4.0.0
+PORT-001,ACC-1001,LOC-0002,GB,,,10 Downing Street,SW1A 2AA,London,,,,,1050,5150,1985,WTC;ORF,1800000,350000,GBP,4.0.0
+PORT-001,ACC-1002,LOC-0003,DE,,,Unter den Linden 77,10117,Berlin,BE,Berlin,,,,1100,5200,2004,WTC;QEQ,4200000,900000,EUR,4.0.0
+PORT-001,ACC-1002,LOC-0004,FR,,,55 Rue du Faubourg Saint-Honore,75008,Paris,IDF,Ile-de-France,,,,1100,5150,1972,WTC,3100000,600000,EUR,4.0.0
+PORT-001,ACC-1003,LOC-0005,US,25.7616810,-80.1917880,1450 Brickell Ave,33131,Miami,FL,Florida,1,1.00,ClientSurvey,1150,5300,2016,WTC;ORF,12000000,2500000,USD,4.0.0
+PORT-001,ACC-1003,LOC-0006,JP,,,1-1 Chiyoda,100-8111,Chiyoda-ku,13,Tokyo,,,,1150,5400,2011,QEQ;WTC,850000000,120000000,JPY,4.0.0
